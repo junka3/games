@@ -128,7 +128,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/04/28/</loc>
+    <loc>https://junka.net/games/2009/04/27/</loc>
     
     <lastmod>2024-04-16</lastmod>
     
@@ -137,7 +137,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/04/27/</loc>
+    <loc>https://junka.net/games/2009/04/28/</loc>
     
     <lastmod>2024-04-16</lastmod>
     
@@ -227,7 +227,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2008/11/9/</loc>
+    <loc>https://junka.net/games/2008/11/10/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -236,7 +236,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2008/11/10/</loc>
+    <loc>https://junka.net/games/2008/11/9/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -290,7 +290,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/02/24/</loc>
+    <loc>https://junka.net/games/2009/02/25/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -299,7 +299,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/02/25/</loc>
+    <loc>https://junka.net/games/2009/02/24/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -317,7 +317,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/05/32/</loc>
+    <loc>https://junka.net/games/2009/05/31/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -326,7 +326,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/05/31/</loc>
+    <loc>https://junka.net/games/2009/05/32/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -344,7 +344,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/06/34/</loc>
+    <loc>https://junka.net/games/2009/06/36/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -362,7 +362,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/06/37/</loc>
+    <loc>https://junka.net/games/2009/06/34/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -371,7 +371,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/06/36/</loc>
+    <loc>https://junka.net/games/2009/06/37/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -389,7 +389,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/08/42/</loc>
+    <loc>https://junka.net/games/2009/08/41/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -398,7 +398,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/08/41/</loc>
+    <loc>https://junka.net/games/2009/08/42/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -416,7 +416,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/10/45/</loc>
+    <loc>https://junka.net/games/2009/11/46/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -425,7 +425,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/11/46/</loc>
+    <loc>https://junka.net/games/2009/10/45/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -479,15 +479,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2010/04/54/</loc>
-    
-    <lastmod>2024-04-15</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/games/2010/04/53/</loc>
     
     <lastmod>2024-04-15</lastmod>
@@ -497,7 +488,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2010/04/55/</loc>
+    <loc>https://junka.net/games/2010/04/54/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -524,7 +515,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2010/05/60/</loc>
+    <loc>https://junka.net/games/2010/04/55/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -534,6 +525,15 @@
   
   <url>
     <loc>https://junka.net/games/2011/01/61/</loc>
+    
+    <lastmod>2024-04-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/games/2010/05/60/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -553,7 +553,7 @@
 
   <url>
     <loc>https://junka.net/games</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
