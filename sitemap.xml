@@ -326,15 +326,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/05/32/</loc>
-    
-    <lastmod>2024-04-15</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/games/2009/06/33/</loc>
     
     <lastmod>2024-04-15</lastmod>
@@ -344,7 +335,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/06/34/</loc>
+    <loc>https://junka.net/games/2009/05/32/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -354,6 +345,15 @@
   
   <url>
     <loc>https://junka.net/games/2009/06/36/</loc>
+    
+    <lastmod>2024-04-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/games/2009/06/34/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -407,25 +407,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2009/08/43/</loc>
-    
-    <lastmod>2024-04-15</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/games/2009/10/45/</loc>
-    
-    <lastmod>2024-04-15</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/games/2009/11/46/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -443,7 +425,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2010/01/48/</loc>
+    <loc>https://junka.net/games/2009/08/43/</loc>
+    
+    <lastmod>2024-04-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/games/2009/11/46/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -461,25 +452,16 @@
   </url>
   
   <url>
+    <loc>https://junka.net/games/2010/01/48/</loc>
+    
+    <lastmod>2024-04-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/games/2010/03/51/</loc>
-    
-    <lastmod>2024-04-15</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/games/2010/04/52/</loc>
-    
-    <lastmod>2024-04-15</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/games/2010/04/54/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -497,7 +479,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2010/04/55/</loc>
+    <loc>https://junka.net/games/2010/04/54/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -506,7 +488,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2010/04/57/</loc>
+    <loc>https://junka.net/games/2010/04/52/</loc>
+    
+    <lastmod>2024-04-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/games/2010/04/55/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -524,7 +515,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/games/2011/01/61/</loc>
+    <loc>https://junka.net/games/2010/04/57/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
@@ -534,6 +525,15 @@
   
   <url>
     <loc>https://junka.net/games/2010/05/60/</loc>
+    
+    <lastmod>2024-04-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/games/2011/01/61/</loc>
     
     <lastmod>2024-04-15</lastmod>
     
